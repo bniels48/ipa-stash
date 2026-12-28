@@ -52,11 +52,21 @@
       "bundleIdentifier": "com.bniels48.doorsign",
       "developerName": "bniels48",
       "subtitle": "Control your ON AIR door sign",
-      "localizedDescription": "Puts your door sign's Control, Themes and Settings pages in one app on iPhone and iPad.\n\nIt needs a sign running netbook-onair-sign on your home network. Away from home, connect to your home network's VPN first.",
+      "localizedDescription": "Puts your door sign's Control, Themes and Settings pages in one app, plus a live view of the sign that works as a desk display, on iPhone and iPad.\n\nIt needs a sign running netbook-onair-sign on your home network. Away from home, connect to your home network's VPN first.",
       "iconURL": "https://raw.githubusercontent.com/bniels48/doorsign-ios/main/DoorSign/Assets.xcassets/AppIcon.appiconset/icon.png",
       "tintColor": "#F03A49",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "2",
+          "date": "2026-12-28",
+          "localizedDescription": "- New View tab: a live copy of the sign's screen\n- The screen stays on while View is open, so it works as a desk display\n- Tap for full screen",
+          "downloadURL": "https://github.com/bniels48/doorsign-ios/releases/download/v1.1.0/DoorSign-1.1.0-unsigned.ipa",
+          "size": 936401,
+          "sha256": "7b1c924e7f0c3b04c97cb04eca525f70f90eb92f9c1e3dcf8969a17187e06d99",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "1",

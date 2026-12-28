@@ -17,7 +17,7 @@ New versions show up there as updates.
 | App | What it does | Needs | Project page |
 | --- | --- | --- | --- |
 | GODsend | Your GODsend server's web console, full screen on iPhone and iPad | iOS 16 or newer and a GODsend 360 Web Extended server | [godsend-ios](https://github.com/bniels48/godsend-ios) |
-| Door Sign | Control, Themes and Settings for your ON AIR door sign | iOS 16 or newer and a sign running [netbook-onair-sign](https://github.com/bniels48/netbook-onair-sign) | [doorsign-ios](https://github.com/bniels48/doorsign-ios) |
+| Door Sign | Control, Themes, Settings and a live view of your ON AIR door sign | iOS 16 or newer and a sign running [netbook-onair-sign](https://github.com/bniels48/netbook-onair-sign) | [doorsign-ios](https://github.com/bniels48/doorsign-ios) |
 
 Code, issues and release downloads live on each app's project page. This repo
 only holds the list.
