@@ -58,6 +58,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.1.1",
+          "buildVersion": "3",
+          "date": "2026-12-28",
+          "localizedDescription": "- The setup screen now suggests doorsign.lan as the sign's address",
+          "downloadURL": "https://github.com/bniels48/doorsign-ios/releases/download/v1.1.1/DoorSign-1.1.1-unsigned.ipa",
+          "size": 936397,
+          "sha256": "b56ad87a493ed8be78ad8e2e56d9df55671476afbf091073715a4aaac55f7f53",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.1.0",
           "buildVersion": "2",
           "date": "2026-12-28",
