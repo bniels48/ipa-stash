@@ -46,6 +46,34 @@
           "NSPhotoLibraryAddUsageDescription": "GODsend can save downloaded images, such as artwork, to your photos."
         }
       }
+    },
+    {
+      "name": "Door Sign",
+      "bundleIdentifier": "com.bniels48.doorsign",
+      "developerName": "bniels48",
+      "subtitle": "Control your ON AIR door sign",
+      "localizedDescription": "Puts your door sign's Control, Themes and Settings pages in one app on iPhone and iPad.\n\nIt needs a sign running netbook-onair-sign on your home network. Away from home, connect to your home network's VPN first.",
+      "iconURL": "https://raw.githubusercontent.com/bniels48/doorsign-ios/main/DoorSign/Assets.xcassets/AppIcon.appiconset/icon.png",
+      "tintColor": "#F03A49",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-28",
+          "localizedDescription": "First release.",
+          "downloadURL": "https://github.com/bniels48/doorsign-ios/releases/download/v1.0.0/DoorSign-1.0.0-unsigned.ipa",
+          "size": 929963,
+          "sha256": "1b396f72f73ba7fa365317d393b019a3a541ec3f82cc085efd1665de7aa1f084",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Door Sign connects to your sign on your home network."
+        }
+      }
     }
   ],
   "news": []
