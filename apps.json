@@ -1,0 +1,52 @@
+{
+  "name": "bniels48's IPA Stash",
+  "subtitle": "iOS apps by bniels48",
+  "description": "All of bniels48's iOS apps in one source, as unsigned IPAs.",
+  "website": "https://github.com/bniels48/ipa-stash",
+  "tintColor": "#A4D268",
+  "featuredApps": [
+    "com.bniels48.godsend"
+  ],
+  "apps": [
+    {
+      "name": "GODsend",
+      "bundleIdentifier": "com.bniels48.godsend",
+      "developerName": "bniels48",
+      "subtitle": "Your GODsend server's web console",
+      "localizedDescription": "Shows your own GODsend server's web console full screen on iPhone and iPad.\n\nIt needs a GODsend 360 Web Extended server on your home network. Away from home, connect to your home network's VPN first.",
+      "iconURL": "https://raw.githubusercontent.com/bniels48/godsend-ios/main/GODsend/Assets.xcassets/AppIcon.appiconset/icon.png",
+      "tintColor": "#A4D268",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "2",
+          "date": "2026-12-26",
+          "localizedDescription": "- The page no longer zooms when you tap a text field or pinch\n- Change the server address in the iOS Settings app, under GODsend",
+          "downloadURL": "https://github.com/bniels48/godsend-ios/releases/download/v1.0.1/GODsend-1.0.1-unsigned.ipa",
+          "size": 349780,
+          "sha256": "c3d72ddec0fc877697b1e73bbd7818bada386d875e2aadf7ea7c1fc45ee61de4",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-25",
+          "localizedDescription": "First release.",
+          "downloadURL": "https://github.com/bniels48/godsend-ios/releases/download/v1.0.0/GODsend-1.0.0-unsigned.ipa",
+          "size": 348660,
+          "sha256": "e9948a7ce1653977d43fc6a13259ef5efa3e82e0cbefe704291aca554553c4f4",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "GODsend connects to your GODsend server on your home network.",
+          "NSPhotoLibraryAddUsageDescription": "GODsend can save downloaded images, such as artwork, to your photos."
+        }
+      }
+    }
+  ],
+  "news": []
+}
